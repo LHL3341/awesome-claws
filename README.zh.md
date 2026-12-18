@@ -122,6 +122,7 @@ OpenClaw 所在的生态横跨：个人 AI 助手、学术研究工作流、编�
 - [**AlexAnys/opencrew**](https://github.com/AlexAnys/opencrew) ![GitHub stars](https://img.shields.io/github/stars/AlexAnys/opencrew?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/AlexAnys/opencrew?style=flat-square) — 支持角色化 agent 和协作执行流的 Agent OS。
 - [**snarktank/antfarm**](https://github.com/snarktank/antfarm) ![GitHub stars](https://img.shields.io/github/stars/snarktank/antfarm?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/snarktank/antfarm?style=flat-square) — 一条命令构建 OpenClaw agent 团队，内置 planner / developer / verifier / tester / reviewer 多角色工作流。
 - [**openlegion-ai/openlegion**](https://github.com/openlegion-ai/openlegion) ![GitHub stars](https://img.shields.io/github/stars/openlegion-ai/openlegion?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/openlegion-ai/openlegion?style=flat-square) — 安全的自主 AI agent 舰队平台，Docker 隔离、多供应商支持、内建成本控制，OpenClaw 替代方案。
+- [**Orkas-AI/Orkas**](https://github.com/Orkas-AI/Orkas) ![GitHub stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/Orkas-AI/Orkas?style=flat-square) — 开源桌面工作区，由 Commander 把项目任务分派给专业 Agent，支持接入已安装的 OpenClaw CLI 作为任务助手。
 
 ## Agent社区
 
