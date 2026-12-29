@@ -250,6 +250,7 @@ OpenClaw 所在的生态横跨：个人 AI 助手、学术研究工作流、编�
 - [**BlockRunAI/awesome-OpenClaw-Money-Maker**](https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker) ![GitHub stars](https://img.shields.io/github/stars/BlockRunAI/awesome-OpenClaw-Money-Maker?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/BlockRunAI/awesome-OpenClaw-Money-Maker?style=flat-square) — 聚焦 OpenClaw 风格 AI agent 变现的精选资源列表。
 - [**EthanAlgoX/MarketBot**](https://github.com/EthanAlgoX/MarketBot) ![GitHub stars](https://img.shields.io/github/stars/EthanAlgoX/MarketBot?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/EthanAlgoX/MarketBot?style=flat-square) — 面向市场分析与自动执行场景的 agent 化工作流项目。
 - [**plagtech/SpraayBatch**](https://github.com/plagtech/SpraayBatch) ![GitHub stars](https://img.shields.io/github/stars/plagtech/SpraayBatch?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/plagtech/SpraayBatch?style=flat-square) — 面向 OpenClaw agent 的 Base 链 ERC-20 批量支付插件，默认使用 USDC，支持批量收款人、单 agent 预算上限及可选 CDP Paymaster 手续费赞助。[ClawHub 插件](https://clawhub.ai/plagtech/plugins/spraay-batch)。
+- [**leadsets/leadsets-skills**](https://github.com/leadsets/leadsets-skills) ![GitHub stars](https://img.shields.io/github/stars/leadsets/leadsets-skills?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/leadsets/leadsets-skills?style=flat-square) — MIT 许可的技能集，通过可连接 OpenClaw 的 Leadsets MCP 服务器创建 B2B 潜在客户列表、补充联系人信息并验证工作邮箱。
 
 ## 渠道与集成
 
